@@ -1,0 +1,141 @@
+algorithm,matrix_size,event,value
+line,1024,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,1024,cpu_core/L1-dcache-load-misses/,47238918
+line,1024,cpu_atom/L1-dcache-loads/,186474614
+line,1024,cpu_core/L1-dcache-loads/,3235211911
+line,1024,cpu_atom/LLC-load-misses/,408176
+line,1024,cpu_core/LLC-load-misses/,1290414
+line,1024,cpu_atom/cycles/,1268648428
+line,1024,cpu_core/cycles/,2301772485
+line,1024,cpu_atom/instructions/,751857490
+line,1024,cpu_core/instructions/,7585292814
+line,1536,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,1536,cpu_core/L1-dcache-load-misses/,193366004
+line,1536,cpu_atom/L1-dcache-loads/,4484455154
+line,1536,cpu_core/L1-dcache-loads/,11066754451
+line,1536,cpu_atom/LLC-load-misses/,35144213
+line,1536,cpu_core/LLC-load-misses/,21410852
+line,1536,cpu_atom/cycles/,4832923414
+line,1536,cpu_core/cycles/,9756131088
+line,1536,cpu_atom/instructions/,10558574604
+line,1536,cpu_core/instructions/,25911771539
+line,2048,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,2048,cpu_core/L1-dcache-load-misses/,413981604
+line,2048,cpu_atom/L1-dcache-loads/,12731297312
+line,2048,cpu_core/L1-dcache-loads/,25931446827
+line,2048,cpu_atom/LLC-load-misses/,117280110
+line,2048,cpu_core/LLC-load-misses/,29866646
+line,2048,cpu_atom/cycles/,13812885568
+line,2048,cpu_core/cycles/,20605189491
+line,2048,cpu_atom/instructions/,30463559718
+line,2048,cpu_core/instructions/,60669829863
+line,2560,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,2560,cpu_core/L1-dcache-load-misses/,1361523376
+line,2560,cpu_atom/L1-dcache-loads/,29237939468
+line,2560,cpu_core/L1-dcache-loads/,50436679438
+line,2560,cpu_atom/LLC-load-misses/,304053993
+line,2560,cpu_core/LLC-load-misses/,54182749
+line,2560,cpu_atom/cycles/,28126987170
+line,2560,cpu_core/cycles/,41318226148
+line,2560,cpu_atom/instructions/,68354243159
+line,2560,cpu_core/instructions/,117958288176
+line,3072,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,3072,cpu_core/L1-dcache-load-misses/,2522559851
+line,3072,cpu_atom/L1-dcache-loads/,44640220705
+line,3072,cpu_core/L1-dcache-loads/,87363766777
+line,3072,cpu_atom/LLC-load-misses/,295349346
+line,3072,cpu_core/LLC-load-misses/,95002067
+line,3072,cpu_atom/cycles/,46353407859
+line,3072,cpu_core/cycles/,72087325780
+line,3072,cpu_atom/instructions/,105303670060
+line,3072,cpu_core/instructions/,204276912304
+line,4096,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,4096,cpu_core/L1-dcache-load-misses/,6694600624
+line,4096,cpu_atom/L1-dcache-loads/,99119457994
+line,4096,cpu_core/L1-dcache-loads/,207172339886
+line,4096,cpu_atom/LLC-load-misses/,753884760
+line,4096,cpu_core/LLC-load-misses/,225912279
+line,4096,cpu_atom/cycles/,101229400928
+line,4096,cpu_core/cycles/,167352224279
+line,4096,cpu_atom/instructions/,231600999373
+line,4096,cpu_core/instructions/,484229476606
+line,6144,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,6144,cpu_core/L1-dcache-load-misses/,21765405611
+line,6144,cpu_atom/L1-dcache-loads/,335933013491
+line,6144,cpu_core/L1-dcache-loads/,697808734210
+line,6144,cpu_atom/LLC-load-misses/,2284135677
+line,6144,cpu_core/LLC-load-misses/,717397496
+line,6144,cpu_atom/cycles/,336392954302
+line,6144,cpu_core/cycles/,551357916278
+line,6144,cpu_atom/instructions/,784924962550
+line,6144,cpu_core/instructions/,1630404956678
+line,8192,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,8192,cpu_core/L1-dcache-load-misses/,53169829339
+line,8192,cpu_atom/L1-dcache-loads/,839616550714
+line,8192,cpu_core/L1-dcache-loads/,1653279648458
+line,8192,cpu_atom/LLC-load-misses/,5954803019
+line,8192,cpu_core/LLC-load-misses/,1773054524
+line,8192,cpu_atom/cycles/,831038728173
+line,8192,cpu_core/cycles/,1334353808705
+line,8192,cpu_atom/instructions/,1963470214707
+line,8192,cpu_core/instructions/,3862516543065
+line,10240,cpu_atom/L1-dcache-load-misses/,<not supported>
+line,10240,cpu_core/L1-dcache-load-misses/,101540853932
+line,10240,cpu_atom/L1-dcache-loads/,1530803327765
+line,10240,cpu_core/L1-dcache-loads/,3229798291468
+line,10240,cpu_atom/LLC-load-misses/,11356722712
+line,10240,cpu_core/LLC-load-misses/,3096613793
+line,10240,cpu_atom/cycles/,1518880020795
+line,10240,cpu_core/cycles/,2551692213413
+line,10240,cpu_atom/instructions/,3577234670655
+line,10240,cpu_core/instructions/,7544618808706
+basic,1024,cpu_atom/L1-dcache-load-misses/,<not supported>
+basic,1024,cpu_core/L1-dcache-load-misses/,1065254495
+basic,1024,cpu_atom/L1-dcache-loads/,1007622702
+basic,1024,cpu_core/L1-dcache-loads/,2184725286
+basic,1024,cpu_atom/LLC-load-misses/,0
+basic,1024,cpu_core/LLC-load-misses/,19056504
+basic,1024,cpu_atom/cycles/,7976844899
+basic,1024,cpu_core/cycles/,12471454135
+basic,1024,cpu_atom/instructions/,3536704901
+basic,1024,cpu_core/instructions/,7677035461
+basic,1536,cpu_atom/L1-dcache-load-misses/,<not supported>
+basic,1536,cpu_core/L1-dcache-load-misses/,3623520319
+basic,1536,cpu_atom/L1-dcache-loads/,5725863440
+basic,1536,cpu_core/L1-dcache-loads/,7339487227
+basic,1536,cpu_atom/LLC-load-misses/,9832
+basic,1536,cpu_core/LLC-load-misses/,430090313
+basic,1536,cpu_atom/cycles/,32835313748
+basic,1536,cpu_core/cycles/,50916032794
+basic,1536,cpu_atom/instructions/,24424739553
+basic,1536,cpu_core/instructions/,25760014197
+basic,2048,cpu_atom/L1-dcache-load-misses/,<not supported>
+basic,2048,cpu_core/L1-dcache-load-misses/,9482078478
+basic,2048,cpu_atom/L1-dcache-loads/,5302023753
+basic,2048,cpu_core/L1-dcache-loads/,17482529127
+basic,2048,cpu_atom/LLC-load-misses/,71387
+basic,2048,cpu_core/LLC-load-misses/,1115647116
+basic,2048,cpu_atom/cycles/,85573183887
+basic,2048,cpu_core/cycles/,127649101208
+basic,2048,cpu_atom/instructions/,18756507610
+basic,2048,cpu_core/instructions/,61368130022
+basic,2560,cpu_atom/L1-dcache-load-misses/,<not supported>
+basic,2560,cpu_core/L1-dcache-load-misses/,27526561379
+basic,2560,cpu_atom/L1-dcache-loads/,13294225881
+basic,2560,cpu_core/L1-dcache-loads/,34037682526
+basic,2560,cpu_atom/LLC-load-misses/,179883
+basic,2560,cpu_core/LLC-load-misses/,2522741613
+basic,2560,cpu_atom/cycles/,203345999456
+basic,2560,cpu_core/cycles/,295698903450
+basic,2560,cpu_atom/instructions/,50929776411
+basic,2560,cpu_core/instructions/,119460112801
+basic,3072,cpu_atom/L1-dcache-load-misses/,<not supported>
+basic,3072,cpu_core/L1-dcache-load-misses/,50991851086
+basic,3072,cpu_atom/L1-dcache-loads/,22455199628
+basic,3072,cpu_core/L1-dcache-loads/,58923653796
+basic,3072,cpu_atom/LLC-load-misses/,85241
+basic,3072,cpu_core/LLC-load-misses/,5832562507
+basic,3072,cpu_atom/cycles/,389264781246
+basic,3072,cpu_core/cycles/,563056057058
+basic,3072,cpu_atom/instructions/,82504291453
+basic,3072,cpu_core/instructions/,206841631285

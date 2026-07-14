@@ -1,0 +1,29 @@
+perf stat -x , \
+-e cycles,instructions,branches,branch-misses,\
+L1-dcache-load-misses,l2_rqsts.miss,LLC-load-misses \
+-o perf_python.csv python3 ./assign1/src/mult.py
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+0. Exit
+Selection?: 1
+Time: 94.127218825 seconds
+Result matrix: 
+524800.0 524800.0 524800.0 524800.0 524800.0 524800.0 524800.0 524800.0 524800.0 524800.0 
+Time: 460.82917420700005 seconds
+Result matrix: 
+1180416.0 1180416.0 1180416.0 1180416.0 1180416.0 1180416.0 1180416.0 1180416.0 1180416.0 1180416.0 
+Time: 788.784523056 seconds
+Result matrix: 
+2098176.0 2098176.0 2098176.0 2098176.0 2098176.0 2098176.0 2098176.0 2098176.0 2098176.0 2098176.0 
+Time: 1798.6235190099999 seconds
+Result matrix: 
+3278080.0 3278080.0 3278080.0 3278080.0 3278080.0 3278080.0 3278080.0 3278080.0 3278080.0 3278080.0 
+Time: 3587.281215649 seconds
+Result matrix: 
+4720128.0 4720128.0 4720128.0 4720128.0 4720128.0 4720128.0 4720128.0 4720128.0 4720128.0 4720128.0 
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+0. Exit
+Selection?: 0

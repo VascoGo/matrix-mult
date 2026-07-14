@@ -1,0 +1,19 @@
+# Compiled binaries
+a.out
+basic_mult
+line_mult
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE / Editor files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
